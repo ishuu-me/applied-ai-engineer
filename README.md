@@ -21,7 +21,7 @@ The site combines a course landing page with an interactive learning workspace. 
 Requirements: **Node.js 20+**. No framework installation or API keys are needed.
 
 ```bash
-git clone https://github.com/ishuu9837/applied-ai-engineer.git
+git clone https://github.com/ishuu-me/applied-ai-engineer.git
 cd applied-ai-engineer
 npm run dev
 ```
@@ -111,7 +111,7 @@ index.html              Landing page and application entry point
 
 **Made by [I⚡️H](https://ishuu.me)**
 
-[GitHub repository](https://github.com/ishuu9837/applied-ai-engineer)
+[GitHub repository](https://github.com/ishuu-me/applied-ai-engineer)
 
 ---
 
